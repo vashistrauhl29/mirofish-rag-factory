@@ -1,0 +1,82 @@
+# Vector-Enabled Web Harvester — Source Registry
+# Defines all seed sources for the MiroFish data acquisition pipeline.
+# Each entry is validated against SourceConfig (Phase 1).
+
+schema_version: "1.0.0"
+
+defaults:
+  rate_limit_rps: 1        # requests per second
+  respect_robots_txt: true
+  timeout_seconds: 30
+  max_retries: 3
+
+sources:
+  # --- arXiv RAG / Agentic papers ---
+  - id: arxiv_rag_survey_2024
+    name: "arXiv RAG Survey 2024"
+    url: "https://arxiv.org/abs/2312.10997"
+    source_type: whitepaper
+    topic_tags: [rag, survey, retrieval-augmented-generation]
+    fetcher: http
+    parser: pdf
+
+  - id: arxiv_agentic_rag_2025
+    name: "arXiv Agentic RAG 2025"
+    url: "https://arxiv.org/abs/2501.09136"
+    source_type: whitepaper
+    topic_tags: [rag, agentic, autonomous-agents]
+    fetcher: http
+    parser: pdf
+
+  # --- HuggingFace Documentation ---
+  - id: huggingface_smolagents_docs
+    name: "HuggingFace smolagents Documentation"
+    url: "https://huggingface.co/docs/smolagents/index"
+    source_type: docs
+    topic_tags: [agents, enterprise-connectors, huggingface]
+    fetcher: http
+    parser: html
+
+  # --- LangChain / LlamaIndex ---
+  - id: langchain_rag_docs
+    name: "LangChain RAG Conceptual Guide"
+    url: "https://python.langchain.com/docs/concepts/rag/"
+    source_type: docs
+    topic_tags: [rag, langchain, enterprise-connectors]
+    fetcher: http
+    parser: html
+
+  - id: llamaindex_agentic_docs
+    name: "LlamaIndex Agentic RAG Guide"
+    url: "https://docs.llamaindex.ai/en/stable/understanding/putting_it_all_together/agents/"
+    source_type: docs
+    topic_tags: [rag, agents, llamaindex]
+    fetcher: http
+    parser: html
+
+  # --- Anthropic ---
+  - id: anthropic_agents_overview
+    name: "Anthropic Building Effective Agents"
+    url: "https://www.anthropic.com/research/building-effective-agents"
+    source_type: whitepaper
+    topic_tags: [agents, anthropic, enterprise-connectors]
+    fetcher: http
+    parser: html
+
+  # --- Weaviate ---
+  - id: weaviate_rag_docs
+    name: "Weaviate RAG Documentation"
+    url: "https://weaviate.io/developers/weaviate/starter-guides/generative"
+    source_type: docs
+    topic_tags: [rag, vector-db, weaviate, enterprise-connectors]
+    fetcher: http
+    parser: html
+
+  # --- GitHub repos ---
+  - id: github_ragflow
+    name: "RAGFlow GitHub Repository"
+    url: "https://api.github.com/repos/infiniflow/ragflow"
+    source_type: repo
+    topic_tags: [rag, open-source, enterprise-connectors]
+    fetcher: github
+    parser: markdown

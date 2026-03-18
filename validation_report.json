@@ -1,0 +1,282 @@
+{
+  "generatedAt": "2026-03-18T05:28:57.654Z",
+  "blueprintPath": "/Users/rahul/Projects/Lead RAG Architect & Swarm Intelligence Strategist/blueprint.json",
+  "p1Baseline": {
+    "strategyAccuracy": 0.8,
+    "meanCitationsPerQuery": 5.2
+  },
+  "p2Results": {
+    "strategyAccuracy": 0.95,
+    "meanCitationsPerQuery": 5.7,
+    "totalTokens": 4223,
+    "queriesRun": 20
+  },
+  "leapfrogIndex": {
+    "strategyAccuracyRatio": 1.1874999999999998,
+    "citationOffsetPrecision": 1.0961538461538463,
+    "index": 1.1509615384615384,
+    "verdict": "LEAPFROG"
+  },
+  "queryResults": [
+    {
+      "label": "sem_01_rag_overview",
+      "rawQuery": "What is retrieval augmented generation and how does it work?",
+      "expectedStrategy": "semantic",
+      "actualStrategy": "semantic",
+      "strategyMatch": true,
+      "citationCount": 10,
+      "tokenUsage": {
+        "promptTokens": 346,
+        "completionTokens": 12,
+        "totalTokens": 358
+      }
+    },
+    {
+      "label": "sem_02_dense_retrieval",
+      "rawQuery": "How do dense passage retrieval models compare to sparse methods?",
+      "expectedStrategy": "semantic",
+      "actualStrategy": "semantic",
+      "strategyMatch": true,
+      "citationCount": 10,
+      "tokenUsage": {
+        "promptTokens": 348,
+        "completionTokens": 12,
+        "totalTokens": 360
+      }
+    },
+    {
+      "label": "sem_03_embedding_models",
+      "rawQuery": "Explain the differences between sentence transformer models",
+      "expectedStrategy": "semantic",
+      "actualStrategy": "semantic",
+      "strategyMatch": true,
+      "citationCount": 5,
+      "tokenUsage": {
+        "promptTokens": 171,
+        "completionTokens": 12,
+        "totalTokens": 183
+      }
+    },
+    {
+      "label": "sem_04_vector_databases",
+      "rawQuery": "What are the trade-offs between vector database systems?",
+      "expectedStrategy": "semantic",
+      "actualStrategy": "semantic",
+      "strategyMatch": true,
+      "citationCount": 5,
+      "tokenUsage": {
+        "promptTokens": 174,
+        "completionTokens": 12,
+        "totalTokens": 186
+      }
+    },
+    {
+      "label": "sem_05_chunking_strategies",
+      "rawQuery": "Describe optimal chunking strategies for retrieval performance",
+      "expectedStrategy": "semantic",
+      "actualStrategy": "semantic",
+      "strategyMatch": true,
+      "citationCount": 5,
+      "tokenUsage": {
+        "promptTokens": 177,
+        "completionTokens": 12,
+        "totalTokens": 189
+      }
+    },
+    {
+      "label": "sem_06_stopwords_fallback",
+      "rawQuery": "the a an of",
+      "expectedStrategy": "semantic",
+      "actualStrategy": "semantic",
+      "strategyMatch": true,
+      "citationCount": 5,
+      "tokenUsage": {
+        "promptTokens": 157,
+        "completionTokens": 12,
+        "totalTokens": 169
+      }
+    },
+    {
+      "label": "kw_07_rag_and_llm",
+      "rawQuery": "RAG AND LLM AND retrieval",
+      "expectedStrategy": "keyword",
+      "actualStrategy": "keyword",
+      "strategyMatch": true,
+      "citationCount": 10,
+      "tokenUsage": {
+        "promptTokens": 337,
+        "completionTokens": 12,
+        "totalTokens": 349
+      }
+    },
+    {
+      "label": "kw_08_dense_or_sparse",
+      "rawQuery": "dense OR sparse retrieval ranking",
+      "expectedStrategy": "keyword",
+      "actualStrategy": "keyword",
+      "strategyMatch": true,
+      "citationCount": 10,
+      "tokenUsage": {
+        "promptTokens": 343,
+        "completionTokens": 12,
+        "totalTokens": 355
+      }
+    },
+    {
+      "label": "kw_09_not_openai",
+      "rawQuery": "embedding models NOT openai benchmark",
+      "expectedStrategy": "keyword",
+      "actualStrategy": "keyword",
+      "strategyMatch": true,
+      "citationCount": 5,
+      "tokenUsage": {
+        "promptTokens": 177,
+        "completionTokens": 12,
+        "totalTokens": 189
+      }
+    },
+    {
+      "label": "kw_10_quoted_phrase",
+      "rawQuery": "\"vector database\" comparison performance",
+      "expectedStrategy": "keyword",
+      "actualStrategy": "keyword",
+      "strategyMatch": true,
+      "citationCount": 4,
+      "tokenUsage": {
+        "promptTokens": 138,
+        "completionTokens": 12,
+        "totalTokens": 150
+      }
+    },
+    {
+      "label": "kw_11_wildcard",
+      "rawQuery": "retriev* augment* generation pipeline",
+      "expectedStrategy": "keyword",
+      "actualStrategy": "keyword",
+      "strategyMatch": true,
+      "citationCount": 5,
+      "tokenUsage": {
+        "promptTokens": 183,
+        "completionTokens": 12,
+        "totalTokens": 195
+      }
+    },
+    {
+      "label": "hyb_12_author_filter",
+      "rawQuery": "retrieval augmented generation author:Lewis",
+      "expectedStrategy": "hybrid",
+      "actualStrategy": "hybrid",
+      "strategyMatch": true,
+      "citationCount": 2,
+      "tokenUsage": {
+        "promptTokens": 92,
+        "completionTokens": 12,
+        "totalTokens": 104
+      }
+    },
+    {
+      "label": "hyb_13_lang_filter_fr",
+      "rawQuery": "modèles langage génération lang:fr",
+      "expectedStrategy": "hybrid",
+      "actualStrategy": "hybrid",
+      "strategyMatch": true,
+      "citationCount": 5,
+      "tokenUsage": {
+        "promptTokens": 171,
+        "completionTokens": 12,
+        "totalTokens": 183
+      }
+    },
+    {
+      "label": "hyb_14_type_filter_arxiv",
+      "rawQuery": "dense retrieval passage encoding type:arxiv",
+      "expectedStrategy": "hybrid",
+      "actualStrategy": "hybrid",
+      "strategyMatch": true,
+      "citationCount": 10,
+      "tokenUsage": {
+        "promptTokens": 352,
+        "completionTokens": 12,
+        "totalTokens": 364
+      }
+    },
+    {
+      "label": "hyb_15_date_range",
+      "rawQuery": "large language model advances from:2024-01-01 to:2025-12-31",
+      "expectedStrategy": "hybrid",
+      "actualStrategy": "hybrid",
+      "strategyMatch": true,
+      "citationCount": 10,
+      "tokenUsage": {
+        "promptTokens": 315,
+        "completionTokens": 12,
+        "totalTokens": 327
+      }
+    },
+    {
+      "label": "hyb_16_author_and_date",
+      "rawQuery": "embedding fine-tuning author:Reimers from:2023-01-01",
+      "expectedStrategy": "hybrid",
+      "actualStrategy": "hybrid",
+      "strategyMatch": true,
+      "citationCount": 2,
+      "tokenUsage": {
+        "promptTokens": 78,
+        "completionTokens": 12,
+        "totalTokens": 90
+      }
+    },
+    {
+      "label": "hyb_17_lang_de_filter",
+      "rawQuery": "Sprachmodelle Wissensrepräsentation lang:de",
+      "expectedStrategy": "hybrid",
+      "actualStrategy": "hybrid",
+      "strategyMatch": true,
+      "citationCount": 3,
+      "tokenUsage": {
+        "promptTokens": 109,
+        "completionTokens": 12,
+        "totalTokens": 121
+      }
+    },
+    {
+      "label": "hyb_18_keyword_and_type_filter",
+      "rawQuery": "RAG AND citations grounding type:news",
+      "expectedStrategy": "hybrid",
+      "actualStrategy": "hybrid",
+      "strategyMatch": true,
+      "citationCount": 5,
+      "tokenUsage": {
+        "promptTokens": 162,
+        "completionTokens": 12,
+        "totalTokens": 174
+      }
+    },
+    {
+      "label": "hyb_19_all_filters",
+      "rawQuery": "retrieval generation author:Lewis lang:en type:arxiv from:2023-01-01 to:2025-12-31",
+      "expectedStrategy": "semantic",
+      "actualStrategy": "hybrid",
+      "strategyMatch": false,
+      "citationCount": 2,
+      "tokenUsage": {
+        "promptTokens": 102,
+        "completionTokens": 12,
+        "totalTokens": 114
+      }
+    },
+    {
+      "label": "hyb_20_multi_filter_keyword",
+      "rawQuery": "RAG OR retrieval author:García lang:es type:research",
+      "expectedStrategy": "hybrid",
+      "actualStrategy": "hybrid",
+      "strategyMatch": true,
+      "citationCount": 1,
+      "tokenUsage": {
+        "promptTokens": 51,
+        "completionTokens": 12,
+        "totalTokens": 63
+      }
+    }
+  ]
+}

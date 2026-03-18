@@ -1,0 +1,104 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "vector-enabled-web-harvester"
+version = "0.1.0"
+description = "Data acquisition pipeline for the MiroFish forecasting simulation"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+
+dependencies = [
+    "httpx>=0.27.0",
+    "trafilatura>=1.12.0",
+    "pdfminer.six>=20221105",
+    "sentence-transformers>=3.0.0",
+    "tiktoken>=0.7.0",
+    "pydantic>=2.7.0",
+    "python-dotenv>=1.0.0",
+    "click>=8.1.7",
+    "PyYAML>=6.0.1",
+    "numpy>=1.26.0",
+]
+
+[project.scripts]
+harvest = "harvester.cli:main"
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.2.0",
+    "pytest-cov>=5.0.0",
+    "pytest-asyncio>=0.23.0",
+    "black>=24.4.0",
+    "isort>=5.13.0",
+    "ruff>=0.4.0",
+    "bandit[toml]>=1.7.9",
+    "respx>=0.21.0",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/harvester"]
+
+# --- black ---
+[tool.black]
+line-length = 88
+target-version = ["py311"]
+
+# --- isort ---
+[tool.isort]
+profile = "black"
+line_length = 88
+known_first_party = ["harvester"]
+src_paths = ["src", "tests"]
+
+# --- ruff ---
+[tool.ruff]
+line-length = 88
+target-version = "py311"
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = [
+    "E",   # pycodestyle errors
+    "W",   # pycodestyle warnings
+    "F",   # pyflakes
+    "I",   # isort
+    "B",   # flake8-bugbear
+    "C4",  # flake8-comprehensions
+    "UP",  # pyupgrade
+    "ANN", # flake8-annotations (type hints)
+    "S",   # flake8-bandit (security)
+    "RUF", # ruff-specific rules
+]
+ignore = [
+    "S101",   # use of assert (allowed in tests)
+]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/**" = ["ANN", "S101"]
+
+# --- pytest ---
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+asyncio_mode = "auto"
+markers = [
+    "unit: fast, isolated unit tests",
+    "integration: tests requiring fixtures or network stubs",
+]
+addopts = "--strict-markers -v"
+
+# --- coverage ---
+[tool.coverage.run]
+source = ["src/harvester"]
+branch = true
+
+[tool.coverage.report]
+show_missing = true
+fail_under = 80
+
+# --- bandit ---
+[tool.bandit]
+targets = ["src"]
+skips = ["B101"]  # assert usage

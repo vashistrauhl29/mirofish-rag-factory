@@ -1,0 +1,7 @@
+Phase 1: MiroFish Forecasting Lab
+MiroFish operates exclusively as a simulation and discovery engine. The backend components established in Phase 4 (the semantic chunkers and embedders) form a high-fidelity data ingestion pipeline.
+Regarding your question: Yes, this architecture is entirely domain-agnostic. Because the harvester relies on standard semantic chunking and vector embeddings, it can ingest research papers, market reports, or technical documentation on any subject. You can repurpose this engine to forecast trends in alternative domains, such as renewable energy or supply chain logistics, by changing the input data. Its current ingestion target is RAG and enterprise search data to predict the architectural evolution of systems like Glean.
+
+Phase 2: Everything Claude Code (ECC) Software Factory
+Once the MiroFish simulation outputs the projected future architecture, Phase 2 begins. The ECC framework is utilized to generate the production codebase for the new tool based on those projections.
+Rule enforcement: The codebase for MiroFish (the research simulation) and the codebase for the Phase 2 product are strictly isolated. MiroFish code is never integrated into the final commercial product.

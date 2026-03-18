@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+.venv/
+.pytest_cache/
+.ruff_cache/
+.coverage
+*.pyc
+
+# Node / Frontend
+node_modules/
+dist/
+.vitest_cache/
+coverage/
+
+# System
+.DS_Store

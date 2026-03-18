@@ -1,0 +1,474 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-03-17T02:54:52.295380+00:00",
+  "pipeline": {
+    "vector_store": {
+      "records_ingested": 50,
+      "records_skipped": 0,
+      "embedding_dim": 16
+    },
+    "orchestrator": {
+      "semantic_weight": 0.7,
+      "keyword_weight": 0.3,
+      "overfetch_factor": 20
+    },
+    "generator": {
+      "max_tokens": 256,
+      "model_name": "gpt-3.5-turbo",
+      "template": "default"
+    }
+  },
+  "dataset": {
+    "total_chunks": 50,
+    "source_groups": {
+      "arxiv": 10,
+      "blog": 10,
+      "docs": 10,
+      "news": 10,
+      "research": 10
+    },
+    "languages": {
+      "en": 35,
+      "fr": 5,
+      "de": 3,
+      "es": 3,
+      "zh": 4
+    },
+    "date_range": {
+      "earliest": "2023-03-01",
+      "latest": "2025-07-01"
+    }
+  },
+  "query_results": [
+    {
+      "label": "sem_01_rag_overview",
+      "raw_query": "What is retrieval augmented generation and how does it work?",
+      "top_k": 10,
+      "expected_strategy": "semantic",
+      "actual_strategy": "semantic",
+      "strategy_match": true,
+      "filters_applied": false,
+      "results_returned": 10,
+      "top1_score": 0.884755,
+      "total_candidates": 50,
+      "token_usage": {
+        "prompt_tokens": 256,
+        "completion_tokens": 0,
+        "total_tokens": 256
+      },
+      "citation_count": 8,
+      "mean_segment_length": 92.88,
+      "retrieval_strategy": "semantic"
+    },
+    {
+      "label": "sem_02_dense_retrieval",
+      "raw_query": "How do dense passage retrieval models compare to sparse methods?",
+      "top_k": 10,
+      "expected_strategy": "semantic",
+      "actual_strategy": "semantic",
+      "strategy_match": true,
+      "filters_applied": false,
+      "results_returned": 10,
+      "top1_score": 0.921023,
+      "total_candidates": 50,
+      "token_usage": {
+        "prompt_tokens": 256,
+        "completion_tokens": 0,
+        "total_tokens": 256
+      },
+      "citation_count": 8,
+      "mean_segment_length": 100.25,
+      "retrieval_strategy": "semantic"
+    },
+    {
+      "label": "sem_03_embedding_models",
+      "raw_query": "Explain the differences between sentence transformer models",
+      "top_k": 5,
+      "expected_strategy": "semantic",
+      "actual_strategy": "semantic",
+      "strategy_match": true,
+      "filters_applied": false,
+      "results_returned": 5,
+      "top1_score": 0.890212,
+      "total_candidates": 50,
+      "token_usage": {
+        "prompt_tokens": 198,
+        "completion_tokens": 9,
+        "total_tokens": 207
+      },
+      "citation_count": 5,
+      "mean_segment_length": 67.4,
+      "retrieval_strategy": "semantic"
+    },
+    {
+      "label": "sem_04_vector_databases",
+      "raw_query": "What are the trade-offs between vector database systems?",
+      "top_k": 5,
+      "expected_strategy": "semantic",
+      "actual_strategy": "semantic",
+      "strategy_match": true,
+      "filters_applied": false,
+      "results_returned": 5,
+      "top1_score": 0.835934,
+      "total_candidates": 50,
+      "token_usage": {
+        "prompt_tokens": 144,
+        "completion_tokens": 9,
+        "total_tokens": 153
+      },
+      "citation_count": 5,
+      "mean_segment_length": 118.8,
+      "retrieval_strategy": "semantic"
+    },
+    {
+      "label": "sem_05_chunking_strategies",
+      "raw_query": "Describe optimal chunking strategies for retrieval performance",
+      "top_k": 5,
+      "expected_strategy": "semantic",
+      "actual_strategy": "semantic",
+      "strategy_match": true,
+      "filters_applied": false,
+      "results_returned": 5,
+      "top1_score": 0.903385,
+      "total_candidates": 50,
+      "token_usage": {
+        "prompt_tokens": 185,
+        "completion_tokens": 9,
+        "total_tokens": 194
+      },
+      "citation_count": 5,
+      "mean_segment_length": 83.8,
+      "retrieval_strategy": "semantic"
+    },
+    {
+      "label": "sem_06_stopwords_fallback",
+      "raw_query": "the a an of",
+      "top_k": 5,
+      "expected_strategy": "semantic",
+      "actual_strategy": "hybrid",
+      "strategy_match": false,
+      "filters_applied": false,
+      "results_returned": 5,
+      "top1_score": 0.7,
+      "total_candidates": 50,
+      "token_usage": {
+        "prompt_tokens": 157,
+        "completion_tokens": 9,
+        "total_tokens": 166
+      },
+      "citation_count": 5,
+      "mean_segment_length": 99.8,
+      "retrieval_strategy": "hybrid"
+    },
+    {
+      "label": "kw_07_rag_and_llm",
+      "raw_query": "RAG AND LLM AND retrieval",
+      "top_k": 10,
+      "expected_strategy": "keyword",
+      "actual_strategy": "keyword",
+      "strategy_match": true,
+      "filters_applied": false,
+      "results_returned": 10,
+      "top1_score": 0.666667,
+      "total_candidates": 50,
+      "token_usage": {
+        "prompt_tokens": 256,
+        "completion_tokens": 0,
+        "total_tokens": 256
+      },
+      "citation_count": 10,
+      "mean_segment_length": 112.4,
+      "retrieval_strategy": "keyword"
+    },
+    {
+      "label": "kw_08_dense_or_sparse",
+      "raw_query": "dense OR sparse retrieval ranking",
+      "top_k": 10,
+      "expected_strategy": "keyword",
+      "actual_strategy": "keyword",
+      "strategy_match": true,
+      "filters_applied": false,
+      "results_returned": 10,
+      "top1_score": 0.75,
+      "total_candidates": 50,
+      "token_usage": {
+        "prompt_tokens": 256,
+        "completion_tokens": 0,
+        "total_tokens": 256
+      },
+      "citation_count": 10,
+      "mean_segment_length": 114.7,
+      "retrieval_strategy": "keyword"
+    },
+    {
+      "label": "kw_09_not_openai",
+      "raw_query": "embedding models NOT openai benchmark",
+      "top_k": 5,
+      "expected_strategy": "keyword",
+      "actual_strategy": "keyword",
+      "strategy_match": true,
+      "filters_applied": false,
+      "results_returned": 5,
+      "top1_score": 0.25,
+      "total_candidates": 50,
+      "token_usage": {
+        "prompt_tokens": 141,
+        "completion_tokens": 9,
+        "total_tokens": 150
+      },
+      "citation_count": 5,
+      "mean_segment_length": 117.2,
+      "retrieval_strategy": "keyword"
+    },
+    {
+      "label": "kw_10_quoted_phrase",
+      "raw_query": "\"vector database\" comparison performance",
+      "top_k": 5,
+      "expected_strategy": "keyword",
+      "actual_strategy": "keyword",
+      "strategy_match": true,
+      "filters_applied": false,
+      "results_returned": 4,
+      "top1_score": 0.75,
+      "total_candidates": 50,
+      "token_usage": {
+        "prompt_tokens": 131,
+        "completion_tokens": 9,
+        "total_tokens": 140
+      },
+      "citation_count": 4,
+      "mean_segment_length": 116.0,
+      "retrieval_strategy": "keyword"
+    },
+    {
+      "label": "kw_11_wildcard",
+      "raw_query": "retriev* augment* generation pipeline",
+      "top_k": 5,
+      "expected_strategy": "keyword",
+      "actual_strategy": "keyword",
+      "strategy_match": true,
+      "filters_applied": false,
+      "results_returned": 5,
+      "top1_score": 0.25,
+      "total_candidates": 50,
+      "token_usage": {
+        "prompt_tokens": 145,
+        "completion_tokens": 9,
+        "total_tokens": 154
+      },
+      "citation_count": 5,
+      "mean_segment_length": 117.6,
+      "retrieval_strategy": "keyword"
+    },
+    {
+      "label": "hyb_12_author_filter",
+      "raw_query": "retrieval augmented generation author:Lewis",
+      "top_k": 10,
+      "expected_strategy": "hybrid",
+      "actual_strategy": "hybrid",
+      "strategy_match": true,
+      "filters_applied": true,
+      "results_returned": 2,
+      "top1_score": 0.52637,
+      "total_candidates": 50,
+      "token_usage": {
+        "prompt_tokens": 71,
+        "completion_tokens": 9,
+        "total_tokens": 80
+      },
+      "citation_count": 2,
+      "mean_segment_length": 130.5,
+      "retrieval_strategy": "hybrid"
+    },
+    {
+      "label": "hyb_13_lang_filter_fr",
+      "raw_query": "mod\u00e8les langage g\u00e9n\u00e9ration lang:fr",
+      "top_k": 10,
+      "expected_strategy": "hybrid",
+      "actual_strategy": "hybrid",
+      "strategy_match": true,
+      "filters_applied": true,
+      "results_returned": 5,
+      "top1_score": 0.653053,
+      "total_candidates": 50,
+      "token_usage": {
+        "prompt_tokens": 172,
+        "completion_tokens": 9,
+        "total_tokens": 181
+      },
+      "citation_count": 5,
+      "mean_segment_length": 120.2,
+      "retrieval_strategy": "hybrid"
+    },
+    {
+      "label": "hyb_14_type_filter_arxiv",
+      "raw_query": "dense retrieval passage encoding type:arxiv",
+      "top_k": 10,
+      "expected_strategy": "hybrid",
+      "actual_strategy": "hybrid",
+      "strategy_match": true,
+      "filters_applied": true,
+      "results_returned": 10,
+      "top1_score": 0.7,
+      "total_candidates": 50,
+      "token_usage": {
+        "prompt_tokens": 256,
+        "completion_tokens": 0,
+        "total_tokens": 256
+      },
+      "citation_count": 10,
+      "mean_segment_length": 116.3,
+      "retrieval_strategy": "hybrid"
+    },
+    {
+      "label": "hyb_15_date_range",
+      "raw_query": "large language model advances from:2024-01-01 to:2025-12-31",
+      "top_k": 10,
+      "expected_strategy": "hybrid",
+      "actual_strategy": "hybrid",
+      "strategy_match": true,
+      "filters_applied": true,
+      "results_returned": 10,
+      "top1_score": 0.638892,
+      "total_candidates": 50,
+      "token_usage": {
+        "prompt_tokens": 256,
+        "completion_tokens": 0,
+        "total_tokens": 256
+      },
+      "citation_count": 9,
+      "mean_segment_length": 84.56,
+      "retrieval_strategy": "hybrid"
+    },
+    {
+      "label": "hyb_16_author_and_date",
+      "raw_query": "embedding fine-tuning author:Reimers from:2023-01-01",
+      "top_k": 5,
+      "expected_strategy": "hybrid",
+      "actual_strategy": "hybrid",
+      "strategy_match": true,
+      "filters_applied": true,
+      "results_returned": 2,
+      "top1_score": 0.795074,
+      "total_candidates": 50,
+      "token_usage": {
+        "prompt_tokens": 73,
+        "completion_tokens": 9,
+        "total_tokens": 82
+      },
+      "citation_count": 2,
+      "mean_segment_length": 108.5,
+      "retrieval_strategy": "hybrid"
+    },
+    {
+      "label": "hyb_17_lang_de_filter",
+      "raw_query": "Sprachmodelle Wissensrepr\u00e4sentation lang:de",
+      "top_k": 5,
+      "expected_strategy": "hybrid",
+      "actual_strategy": "hybrid",
+      "strategy_match": true,
+      "filters_applied": true,
+      "results_returned": 3,
+      "top1_score": 0.860608,
+      "total_candidates": 50,
+      "token_usage": {
+        "prompt_tokens": 129,
+        "completion_tokens": 9,
+        "total_tokens": 138
+      },
+      "citation_count": 3,
+      "mean_segment_length": 122.33,
+      "retrieval_strategy": "hybrid"
+    },
+    {
+      "label": "hyb_18_keyword_and_type_filter",
+      "raw_query": "RAG AND citations grounding type:news",
+      "top_k": 5,
+      "expected_strategy": "hybrid",
+      "actual_strategy": "keyword",
+      "strategy_match": false,
+      "filters_applied": true,
+      "results_returned": 1,
+      "top1_score": 1.0,
+      "total_candidates": 50,
+      "token_usage": {
+        "prompt_tokens": 45,
+        "completion_tokens": 9,
+        "total_tokens": 54
+      },
+      "citation_count": 1,
+      "mean_segment_length": 114.0,
+      "retrieval_strategy": "keyword"
+    },
+    {
+      "label": "hyb_19_all_filters",
+      "raw_query": "retrieval generation author:Lewis lang:en type:arxiv from:2023-01-01 to:2025-12-31",
+      "top_k": 10,
+      "expected_strategy": "semantic",
+      "actual_strategy": "hybrid",
+      "strategy_match": false,
+      "filters_applied": true,
+      "results_returned": 2,
+      "top1_score": 0.60614,
+      "total_candidates": 50,
+      "token_usage": {
+        "prompt_tokens": 93,
+        "completion_tokens": 9,
+        "total_tokens": 102
+      },
+      "citation_count": 2,
+      "mean_segment_length": 130.5,
+      "retrieval_strategy": "hybrid"
+    },
+    {
+      "label": "hyb_20_multi_filter_keyword",
+      "raw_query": "RAG OR retrieval author:Garc\u00eda lang:es type:research",
+      "top_k": 5,
+      "expected_strategy": "hybrid",
+      "actual_strategy": "keyword",
+      "strategy_match": false,
+      "filters_applied": true,
+      "results_returned": 0,
+      "top1_score": 0.0,
+      "total_candidates": 50,
+      "token_usage": {
+        "prompt_tokens": 27,
+        "completion_tokens": 9,
+        "total_tokens": 36
+      },
+      "citation_count": 0,
+      "mean_segment_length": 0.0,
+      "retrieval_strategy": "keyword"
+    }
+  ],
+  "aggregate_metrics": {
+    "total_queries": 20,
+    "strategy_distribution": {
+      "semantic": 5,
+      "hybrid": 8,
+      "keyword": 7
+    },
+    "strategy_accuracy": 0.8,
+    "total_tokens": 3373,
+    "mean_prompt_tokens": 162.35,
+    "mean_completion_tokens": 6.3,
+    "mean_results_returned": 5.45,
+    "mean_citations_per_query": 5.2,
+    "filters_applied_count": 9,
+    "queries_with_zero_results": 1
+  },
+  "architecture_spec": {
+    "retrieval_pattern": "RAG",
+    "chunking_strategy": "SemanticChunker(512 tokens, 64 overlap)",
+    "embedding_model": "stub-minilm-16d (query-hash seeded)",
+    "search_strategies": [
+      "SEMANTIC",
+      "KEYWORD",
+      "HYBRID"
+    ],
+    "normalisation": "min-max per dimension in hybrid mode",
+    "metadata_filtering": "post-search over-fetch (factor=20)",
+    "generation": "template-fill with tiktoken cl100k_base accounting",
+    "citation_tracking": "character-offset mapping"
+  }
+}
